@@ -2,12 +2,29 @@
  - [Change Installation Directory](Change-Installation-Directory)
 
 ## Available Data Collecting
- - Launcher debug information
- - DxDiag
- - MSInfo32
- - Connection info to game servers
- - Game logs
- - Game settings
- - Crash reports
- - Create zip archive
+
+#### Launcher debug information
+This option will start the Dreadnought launcher in debug mode. If the support tool is not running as administrator, you will have to allow the Dreadnought launcher to run with administrative permissions in order to collect the data. After a few seconds, the launcher will be closed again and the tool can continue.
+
+#### DxDiag & MSInfo32
+While separate options, they merely gather the DxDiag and MSInfo32 reports. MSInfo32 might give you some popups while it's creating the report.
+
+#### Connection info to game servers
+To analyze the connection to the dreadnought servers, this option will scan the game logs for IP addresses and ping them. This option requires you to have at least started the client and closed it.
+
+#### Game logs
+Collects the game logs and adds them. In order to get the most recent logs, the client has to be shut down as this is the moment the logs are created.
+
+#### Game settings
+This will include game settings such as keybindings, screen resolution, volume settings and graphic settings. While not always necessary, they can help CS and QA identify possible causes.
+
+#### Crash reports
+Sometimes the client leaves behind some crash reports. Those reports will allow the developer to hook up the crash to their debugger and try to find out what the cause of the crash was.
+
+#### Create zip archive
+This option wraps up all collected data in a zip file on your desktop called `DN_Support.zip`
+
+The collected files will also be available via the menu item 'Open'.
+
+~[Open Collected Files](http://i.imgur.com/Lq0qjY5.png)
 
