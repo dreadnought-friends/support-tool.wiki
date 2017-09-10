@@ -26,5 +26,5 @@ This option wraps up all collected data in a zip file on your desktop called `DN
 
 The collected files will also be available via the menu item 'Open'.
 
-~[Open Collected Files](http://i.imgur.com/Lq0qjY5.png)
+![Open Collected Files](http://i.imgur.com/Lq0qjY5.png)
 
