@@ -1,5 +1,5 @@
 ## Available Tools
- - Change Installation Directory
+ - [Change Installation Directory](Change-Installation-Directory)
 
 ## Available Data Collecting
  - Launcher debug information
