@@ -1,3 +1,6 @@
+## Download & Installation
+The latest version can be downloaded form the [releases page](https://github.com/dreadnought-friends/support-tool/releases). No installation is required, it's a standalone executable.
+
 ## Available Tools
  - [Change Installation Directory](Change-Installation-Directory)
 
