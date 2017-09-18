@@ -4,8 +4,8 @@ The latest version can be downloaded form the [releases page](https://github.com
 ![Screenshot](https://i.imgur.com/UJmZev4.png)
 
 ## Available Tools
- - [Change Installation Directory](Change-Installation-Directory)
  - [Keyboard Settings](Keyboard-Settings)
+ - [Change Installation Directory](Change-Installation-Directory)
 
 ## Available Data Collecting
 
