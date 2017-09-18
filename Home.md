@@ -5,6 +5,7 @@ The latest version can be downloaded form the [releases page](https://github.com
 
 ## Available Tools
  - [Change Installation Directory](Change-Installation-Directory)
+ - [Keyboard Settings](Keyboard-Settings)
 
 ## Available Data Collecting
 
