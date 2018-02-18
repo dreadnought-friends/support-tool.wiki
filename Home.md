@@ -6,6 +6,7 @@ The latest version can be downloaded form the [releases page](https://github.com
 ## Available Tools
  - [Keyboard Settings](Keyboard-Settings)
  - [Change Installation Directory](Change-Installation-Directory)
+ - [Export Ping Data](Export-Ping-Data)
 
 ## Available Data Collecting
 
