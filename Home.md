@@ -17,7 +17,9 @@ This option will start the Dreadnought launcher in debug mode. If the support to
 While separate options, they merely gather the DxDiag and MSInfo32 reports. MSInfo32 might give you some popups while it's creating the report.
 
 #### Connection info to game servers
-To analyze the connection to the dreadnought servers, this option will scan the game logs for IP addresses and ping them. This option requires you to have at least started the client and closed it.
+To analyze the connection to the dreadnought servers, this option will scan the game logs for IP addresses and ping them. This option requires you to have at least started the client and played a match, for more accurate results.
+
+The tool pings the main server of Dreadnought every second. Every ping is stored internally and will be added to the collected files if this option is selected. To manually extract this information, please check [Export Ping Data](Export-Ping-Data).
 
 #### Game logs
 Collects the game logs and adds them. In order to get the most recent logs, the client has to be shut down as this is the moment the logs are created.
