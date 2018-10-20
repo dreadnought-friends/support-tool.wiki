@@ -1,3 +1,10 @@
+# _This feature is no longer present due to the steam release!_
+
+***
+
+***
+
+
 This feature makes it possible to change the installation directory where Dreadnought is located according to windows. This will solve the following issues:
  - Unable to properly uninstall the client
  - The support tool being unable to initially locate the client
