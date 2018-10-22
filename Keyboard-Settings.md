@@ -1,5 +1,6 @@
 This tool allows you to change between Qwerty and Azerty key bindings for your modules. As Dreadnought has issues properly binding keys to the given buttons, this tool will update the settings for you.
 
+
 > Before you start, make sure to close the Dreadnought client or changes might not be saved properly.
 
 ## How does this feature work?
