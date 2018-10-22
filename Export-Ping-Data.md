@@ -1,5 +1,6 @@
 This feature makes it possible to extract the ping data which is gathered while the tool is running.
 
+
 ## How does this feature work?
 
 #### Step 1
